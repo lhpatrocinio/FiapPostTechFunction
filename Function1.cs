@@ -13,7 +13,7 @@ namespace funcuserblock
     {
         private readonly ILogger _logger;
         private readonly HttpClient _httpClient;
-        private readonly string baseUrl = "https://aca-usersapi.ambitiouswave-9b430fa3.brazilsouth.azurecontainerapps.io";
+        private readonly string baseUrl = "http://localhost:5000/";
           
 
         public Function1(ILoggerFactory loggerFactory)
@@ -23,7 +23,7 @@ namespace funcuserblock
         }
 
         [Function("Function1")]
-        public async Task Run([TimerTrigger("0 */10 * * * *")] TimerInfo myTimer)
+        public async Task Run([TimerTrigger("0 */2 * * * *")] TimerInfo myTimer)
         {
             _logger.LogInformation("C# HTTP trigger function iniciou o processamento.");
 
